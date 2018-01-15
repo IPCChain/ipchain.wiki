@@ -326,7 +326,7 @@ Gets the information that is connected to the node using the addnode command.
 cli-cmd Example: 	./ipchain-cli  getaddednodeinfo
 
 Return value: the connection information of the node added by addnode. The format is as follows:
-#The Wallet Safe
+# The Wallet Safe
 ## WalletLock
 Lock a wallet.
 
@@ -402,7 +402,7 @@ cli-cmd Example: 	./ipchain-cli  clearbanned
 Return value: clear blacklist list. 
 
 Return value: clear blacklist list. 
-#Message signatures
+# Message signatures
 ## SignMessage
 Sign the message with the private key of the address.
 
