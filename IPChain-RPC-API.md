@@ -163,6 +163,20 @@ fromaccount:The designated account of the sender;
 amounts:Send to the specified address and the corresponding numeric value. Unit of ipc.
 
 Return value: txid
+##SendTokenMany
+Create transactions that send the token output to multiple addresses and broadcast to the network.
+
+cli-cmd Example: 	./ipchain-cli  sendtokenmany  [fromaccount] [symbol] [amounts] 
+
+parameters：
+
+fromaccount:The designated account of the sender;
+
+symbol:	The type of token sent ;
+
+amounts:Send to the specified address and the corresponding numeric value. 
+
+Return value: txid。
 ## SendRawTransaction
 Verify transactions and send them to P2P networks.
 
@@ -286,13 +300,13 @@ Return value: successfully returns null, and error information is returned when 
 ## ImportWallet
 Import the wallet file with the private key information.
 
-cli-cmd Example: 	./ipchain-cli  importprivkey  [filename]
+cli-cmd Example: 	./ipchain-cli  importwallet  [filename]
 
 parameters：
 
-filename:The file that dumprivkey gets.
+filename:The file that dumpwallet gets.
 
-Return value: successfully returns null, failure returns the cause of failure.
+Return value: successfully returns null, failure returns the cause of failure
 ## AddMultiSigAddress
 Add multiple signature addresses to your wallet.
 # P2P Network
