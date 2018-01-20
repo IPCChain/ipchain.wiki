@@ -163,7 +163,7 @@ fromaccount:The designated account of the sender;
 amounts:Send to the specified address and the corresponding numeric value. Unit of ipc.
 
 Return value: txid
-##SendTokenMany
+## SendTokenMany
 Create transactions that send the token output to multiple addresses and broadcast to the network.
 
 cli-cmd Example: 	./ipchain-cli  sendtokenmany  [fromaccount] [symbol] [amounts] 
